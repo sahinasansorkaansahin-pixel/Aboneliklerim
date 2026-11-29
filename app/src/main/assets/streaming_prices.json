@@ -1449,7 +1449,7 @@
           },
           {
             "name": "Duo",
-            "price": 45.99,
+            "price": 46.99,
             "currency": "PLN",
             "period": "monthly"
           },
@@ -1704,7 +1704,7 @@
           },
           {
             "name": "Family",
-            "price": 18100,
+            "price": 18200,
             "currency": "KRW",
             "period": "monthly"
           }
