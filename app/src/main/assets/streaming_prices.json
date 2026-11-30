@@ -1245,7 +1245,7 @@
           },
           {
             "name": "Family",
-            "price": 129.0,
+            "price": 139.0,
             "currency": "DKK",
             "period": "monthly"
           }
@@ -1704,7 +1704,7 @@
           },
           {
             "name": "Family",
-            "price": 18200,
+            "price": 18100,
             "currency": "KRW",
             "period": "monthly"
           }
