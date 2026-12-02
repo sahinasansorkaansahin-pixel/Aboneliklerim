@@ -69,7 +69,7 @@
         "plans": [
           {
             "name": "Prime Video",
-            "price": 1100,
+            "price": 1200,
             "currency": "JPY",
             "period": "monthly"
           },
@@ -82,7 +82,7 @@
         ]
       },
       "GBP": {
-        "base_price": 10.99,
+        "base_price": 11.99,
         "base_currency": "GBP",
         "plans": [
           {
@@ -93,7 +93,7 @@
           },
           {
             "name": "Prime Monthly",
-            "price": 10.99,
+            "price": 11.99,
             "currency": "GBP",
             "period": "monthly"
           }
@@ -1125,7 +1125,7 @@
           },
           {
             "name": "Family",
-            "price": 23400,
+            "price": 23300,
             "currency": "KRW",
             "period": "monthly"
           }
@@ -2475,7 +2475,7 @@
           },
           {
             "name": "Premium (2 TB)",
-            "price": 24.99,
+            "price": 23.99,
             "currency": "PLN",
             "period": "monthly"
           }
@@ -2982,7 +2982,7 @@
           },
           {
             "name": "Family (6 TB)",
-            "price": 24.99,
+            "price": 23.99,
             "currency": "PLN",
             "period": "monthly"
           }
