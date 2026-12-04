@@ -118,7 +118,7 @@
         ]
       },
       "KRW": {
-        "base_price": 15900,
+        "base_price": 15800,
         "base_currency": "KRW",
         "plans": [
           {
@@ -129,7 +129,7 @@
           },
           {
             "name": "Prime Monthly",
-            "price": 15900,
+            "price": 15800,
             "currency": "KRW",
             "period": "monthly"
           }
@@ -298,7 +298,7 @@
         ]
       },
       "THB": {
-        "base_price": 259.0,
+        "base_price": 249.0,
         "base_currency": "THB",
         "plans": [
           {
@@ -309,7 +309,7 @@
           },
           {
             "name": "Prime Monthly",
-            "price": 259.0,
+            "price": 249.0,
             "currency": "THB",
             "period": "monthly"
           }
@@ -1102,7 +1102,7 @@
         ]
       },
       "KRW": {
-        "base_price": 13800,
+        "base_price": 13700,
         "base_currency": "KRW",
         "plans": [
           {
@@ -1113,26 +1113,26 @@
           },
           {
             "name": "Individual",
-            "price": 13800,
+            "price": 13700,
             "currency": "KRW",
             "period": "monthly"
           },
           {
             "name": "Duo",
-            "price": 20200,
+            "price": 20000,
             "currency": "KRW",
             "period": "monthly"
           },
           {
             "name": "Family",
-            "price": 23300,
+            "price": 23200,
             "currency": "KRW",
             "period": "monthly"
           }
         ]
       },
       "UAH": {
-        "base_price": 229.0,
+        "base_price": 239.0,
         "base_currency": "UAH",
         "plans": [
           {
@@ -1143,7 +1143,7 @@
           },
           {
             "name": "Individual",
-            "price": 229.0,
+            "price": 239.0,
             "currency": "UAH",
             "period": "monthly"
           },
@@ -1167,7 +1167,7 @@
         "plans": [
           {
             "name": "Student",
-            "price": 59.0,
+            "price": 69.0,
             "currency": "SEK",
             "period": "monthly"
           },
@@ -1185,14 +1185,14 @@
           },
           {
             "name": "Family",
-            "price": 199.0,
+            "price": 209.0,
             "currency": "SEK",
             "period": "monthly"
           }
         ]
       },
       "NOK": {
-        "base_price": 109.0,
+        "base_price": 119.0,
         "base_currency": "NOK",
         "plans": [
           {
@@ -1203,7 +1203,7 @@
           },
           {
             "name": "Individual",
-            "price": 109.0,
+            "price": 119.0,
             "currency": "NOK",
             "period": "monthly"
           },
@@ -1215,7 +1215,7 @@
           },
           {
             "name": "Family",
-            "price": 189.0,
+            "price": 199.0,
             "currency": "NOK",
             "period": "monthly"
           }
@@ -1462,7 +1462,7 @@
         ]
       },
       "CZK": {
-        "base_price": 169.0,
+        "base_price": 179.0,
         "base_currency": "CZK",
         "plans": [
           {
@@ -1473,7 +1473,7 @@
           },
           {
             "name": "Individual",
-            "price": 169.0,
+            "price": 179.0,
             "currency": "CZK",
             "period": "monthly"
           },
@@ -1687,24 +1687,24 @@
         ]
       },
       "KRW": {
-        "base_price": 11700,
+        "base_price": 11600,
         "base_currency": "KRW",
         "plans": [
           {
             "name": "Student",
-            "price": 6400,
+            "price": 6300,
             "currency": "KRW",
             "period": "monthly"
           },
           {
             "name": "Individual",
-            "price": 11700,
+            "price": 11600,
             "currency": "KRW",
             "period": "monthly"
           },
           {
             "name": "Family",
-            "price": 18000,
+            "price": 17900,
             "currency": "KRW",
             "period": "monthly"
           }
@@ -2211,7 +2211,7 @@
           },
           {
             "name": "Premium (2 TB)",
-            "price": 10600,
+            "price": 10500,
             "currency": "KRW",
             "period": "monthly"
           }
@@ -2475,7 +2475,7 @@
           },
           {
             "name": "Premium (2 TB)",
-            "price": 23.99,
+            "price": 24.99,
             "currency": "PLN",
             "period": "monthly"
           }
@@ -2718,7 +2718,7 @@
           },
           {
             "name": "Family (6 TB)",
-            "price": 10600,
+            "price": 10500,
             "currency": "KRW",
             "period": "monthly"
           }
@@ -2760,7 +2760,7 @@
           },
           {
             "name": "Personal (1 TB)",
-            "price": 59.0,
+            "price": 69.0,
             "currency": "SEK",
             "period": "monthly"
           },
@@ -2982,7 +2982,7 @@
           },
           {
             "name": "Family (6 TB)",
-            "price": 23.99,
+            "price": 24.99,
             "currency": "PLN",
             "period": "monthly"
           }
