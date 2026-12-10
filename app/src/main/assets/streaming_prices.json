@@ -82,7 +82,7 @@
         ]
       },
       "GBP": {
-        "base_price": 11.99,
+        "base_price": 10.99,
         "base_currency": "GBP",
         "plans": [
           {
@@ -93,7 +93,7 @@
           },
           {
             "name": "Prime Monthly",
-            "price": 11.99,
+            "price": 10.99,
             "currency": "GBP",
             "period": "monthly"
           }
@@ -1192,7 +1192,7 @@
         ]
       },
       "NOK": {
-        "base_price": 119.0,
+        "base_price": 109.0,
         "base_currency": "NOK",
         "plans": [
           {
@@ -1203,7 +1203,7 @@
           },
           {
             "name": "Individual",
-            "price": 119.0,
+            "price": 109.0,
             "currency": "NOK",
             "period": "monthly"
           },
@@ -1215,7 +1215,7 @@
           },
           {
             "name": "Family",
-            "price": 199.0,
+            "price": 189.0,
             "currency": "NOK",
             "period": "monthly"
           }
@@ -1299,7 +1299,7 @@
           },
           {
             "name": "Duo",
-            "price": 24.99,
+            "price": 23.99,
             "currency": "AUD",
             "period": "monthly"
           },
@@ -2499,7 +2499,7 @@
           },
           {
             "name": "Premium (2 TB)",
-            "price": 139.0,
+            "price": 129.0,
             "currency": "CZK",
             "period": "monthly"
           }
@@ -3006,7 +3006,7 @@
           },
           {
             "name": "Family (6 TB)",
-            "price": 139.0,
+            "price": 129.0,
             "currency": "CZK",
             "period": "monthly"
           }
