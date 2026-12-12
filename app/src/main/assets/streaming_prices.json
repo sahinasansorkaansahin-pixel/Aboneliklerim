@@ -244,7 +244,7 @@
         ]
       },
       "SGD": {
-        "base_price": 15.99,
+        "base_price": 16.99,
         "base_currency": "SGD",
         "plans": [
           {
@@ -255,7 +255,7 @@
           },
           {
             "name": "Prime Monthly",
-            "price": 15.99,
+            "price": 16.99,
             "currency": "SGD",
             "period": "monthly"
           }
@@ -1467,7 +1467,7 @@
         "plans": [
           {
             "name": "Student",
-            "price": 89.0,
+            "price": 99.0,
             "currency": "CZK",
             "period": "monthly"
           },
@@ -1639,7 +1639,7 @@
         ]
       },
       "GBP": {
-        "base_price": 7.99,
+        "base_price": 8.99,
         "base_currency": "GBP",
         "plans": [
           {
@@ -1650,7 +1650,7 @@
           },
           {
             "name": "Individual",
-            "price": 7.99,
+            "price": 8.99,
             "currency": "GBP",
             "period": "monthly"
           },
@@ -1680,7 +1680,7 @@
           },
           {
             "name": "Family",
-            "price": 14.99,
+            "price": 13.99,
             "currency": "AZN",
             "period": "monthly"
           }
@@ -3000,7 +3000,7 @@
           },
           {
             "name": "Personal (1 TB)",
-            "price": 89.0,
+            "price": 99.0,
             "currency": "CZK",
             "period": "monthly"
           },
