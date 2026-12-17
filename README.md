@@ -43,7 +43,7 @@ Proje kararlı çalışıyor ancak mimari olarak büyümeye ve refactor edilmeye
 3. **Deprecated API'lerin Güncellenmesi:** `startActivityForResult` gibi eski yapılandırmalar `ActivityResultLauncher` ile modernize edilebilir.
 4. **Test Coverage:** Birim ve UI testleri eklenebilir.
 
-Teknik detaylar için **[STREAMING_SYSTEM_README.md](STREAMING_SYSTEM_README.md)** dosyasını okuyun. Katkı sağlamak için **[CONTRIBUTING.md](CONTRIBUTING.md)** kılavuzuna bakın.
+Teknik mimari için **[ARCHITECTURE.md](ARCHITECTURE.md)**, streaming fiyat sistemi için **[STREAMING_SYSTEM_README.md](STREAMING_SYSTEM_README.md)** dosyalarını okuyun. Katkı sağlamak için **[CONTRIBUTING.md](CONTRIBUTING.md)** kılavuzuna bakın.
 
 ---
 **Geliştiren:** Falcon APP Studios & Topluluk
