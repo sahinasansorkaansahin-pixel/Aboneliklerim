@@ -28,7 +28,6 @@ Bu doküman, Aboneliklerim Android uygulamasının teknik mimarisini açıklar.
 │  SharedPreferences (subs_list JSON) + Gson              │
 │  SharedPreferences (currency_prefs: rates + timestamp)  │
 │  Firebase Auth + Firestore (yedekleme, global kurlar)   │
-│  assets/streaming_prices.json (platform fiyatları)      │
 └─────────────────────────────────────────────────────────┘
 ```
 
@@ -147,16 +146,8 @@ Tek fragment iki modu destekler: `REGULAR` ve `ONETIME`.
 
 ---
 
-## 8. Streaming Fiyat Sistemi
 
-- `app/src/main/assets/streaming_prices.json`: Netflix, Spotify, Apple Music, Amazon Prime Video için 20 ülke/bölge fiyatları + `supported_currencies` listeleri.
-- `update_streaming_prices.py`: platformların resmi sitelerinden fiyat çeken güncelleme betiği.
-- `.github/workflows/update_prices.yml`: zamanlanmış otomatik güncelleme (commit: `chore: auto-update streaming prices [skip ci]`).
-- Detaylar: [STREAMING_SYSTEM_README.md](STREAMING_SYSTEM_README.md)
-
----
-
-## 9. Lokalizasyon
+## 8. Lokalizasyon
 
 - **20 dil:** `values` (EN) + 19 `values-*` dizini (tr, de, fr, it, es, pt, nl, sv, no, da, fi, pl, cs, az, ja, ko, th, ar, uk).
 - Dil seçimi `LocaleHelper` + AppCompat `autoStoreLocales` ile yapılır; sistem dili desteklenen dillerden biriyse varsayılan olarak kullanılır.
@@ -164,7 +155,7 @@ Tek fragment iki modu destekler: `REGULAR` ve `ONETIME`.
 
 ---
 
-## 10. Widget'lar
+## 9. Widget'lar
 
 - `SubscriptionWidget`: tüm aktif aboneliklerin özeti.
 - `SubscriptionOneTimeWidget`: yaklaşan tek seferlik ödemeler.
@@ -172,7 +163,7 @@ Tek fragment iki modu destekler: `REGULAR` ve `ONETIME`.
 
 ---
 
-## 11. Bilinen Sınırlamalar & Teknik Borç
+## 10. Bilinen Sınırlamalar & Teknik Borç
 
 1. **Veritabanı yok:** `SharedPreferences` + JSON; büyük veri setlerinde performans riski → Room göçü planlanıyor.
 2. **MVVM yok:** İş mantığı Activity/Fragment içinde → mimari refactor gerekli.
@@ -183,7 +174,7 @@ Tek fragment iki modu destekler: `REGULAR` ve `ONETIME`.
 
 ---
 
-## 12. Derleme Bilgileri
+## 11. Derleme Bilgileri
 
 | Özellik | Değer |
 |---|---|

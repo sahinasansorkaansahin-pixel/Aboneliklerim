@@ -8,7 +8,6 @@ Uygulama Kotlin ve modern Android geliştirme standartları gözetilerek gelişt
 
 - **20 Dil Desteği:** Uygulama içi dil seçici ile Türkçe, İngilizce, Almanca, Fransızca, İtalyanca, İspanyolca, Portekizce, Hollandaca, İsveççe, Norveççe, Danca, Fince, Lehçe, Çekçe, Azerice, Japonca, Korece, Tayca, Arapça ve Ukraynaca dahil 20 dilde tam yerelleştirme (RTL desteği dahil).
 - **Canlı Döviz Kurları:** Abonelik fiyatları anlık kur bilgisiyle tek para biriminde toplanır. Kurlar önce Firestore `global/currency_rates` dokümanından, ardından `open.er-api.com` API'sinden alınır; 4 saatlik önbellek ile çevrimdışı kullanım desteklenir.
-- **Akıllı Streaming Fiyat Veritabanı:** Netflix, Spotify, Apple Music ve Amazon Prime Video için 20 ülkede resmi güncel fiyatlar `streaming_prices.json` içinde tutulur. Fiyatlar `update_streaming_prices.py` betiğiyle otomatik güncellenir (GitHub Actions ile haftalık).
 - **Harcama Raporları:** Düzenli (REGULAR) ve tek seferlik (ONE-TIME) abonelikler için ayrı rapor ekranı; günlük/haftalık/aylık/yıllık periyot seçimi, aylık harcama trendi grafiği ve kategori bazlı kırılım içerir.
 - **Abonelik Yönetimi:** Tek seferlik ödemeler, periyot bazlı tekrarlayan abonelikler (günlük/haftalık/aylık/yıllık, özel periyot değeri), arşivleme, kategori/etiket ve HEX renk kişiselleştirmesi.
 - **Ana Ekran Widget'ları:** Tüm aboneliklerin özeti ve tek seferlik ödemelerin listesi için iki ayrı ana ekran widget'ı.
@@ -24,7 +23,6 @@ Uygulama Kotlin ve modern Android geliştirme standartları gözetilerek gelişt
 - **Veri Saklama:** `SharedPreferences` + `Gson` (yerel JSON); bulut senkronizasyon için Firebase Firestore
 - **Backend:** Firebase Auth + Firestore (yedekleme, kur verileri, premium durum doğrulama)
 - **Arka Plan:** `AlarmManager`, `NotificationManager`, `WorkManager`
-- **Fiyat Verisi:** `assets/streaming_prices.json` + otomatik güncelleme pipeline'ı (`.github/workflows`)
 
 ## 🚀 Kurulum ve Çalıştırma
 
@@ -43,7 +41,7 @@ Proje kararlı çalışıyor ancak mimari olarak büyümeye ve refactor edilmeye
 3. **Deprecated API'lerin Güncellenmesi:** `startActivityForResult` gibi eski yapılandırmalar `ActivityResultLauncher` ile modernize edilebilir.
 4. **Test Coverage:** Birim ve UI testleri eklenebilir.
 
-Teknik mimari için **[ARCHITECTURE.md](ARCHITECTURE.md)**, streaming fiyat sistemi için **[STREAMING_SYSTEM_README.md](STREAMING_SYSTEM_README.md)** dosyalarını okuyun. Katkı sağlamak için **[CONTRIBUTING.md](CONTRIBUTING.md)** kılavuzuna bakın.
+Teknik mimari için **[ARCHITECTURE.md](ARCHITECTURE.md)** dosyasını okuyun. Katkı sağlamak için **[CONTRIBUTING.md](CONTRIBUTING.md)** kılavuzuna bakın.
 
 ---
 **Geliştiren:** Falcon APP Studios & Topluluk
